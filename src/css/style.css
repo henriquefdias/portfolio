@@ -11,7 +11,7 @@
     flex-direction: column;
 }
 
-/* @keyframes animation-item-animado {
+@keyframes animation-item-animado {
     from {
         opacity: 100%;
     }
@@ -26,4 +26,4 @@
     animation-duration: 2s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
-} */
+}
